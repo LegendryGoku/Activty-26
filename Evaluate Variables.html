@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Evaluate Function in JavaScript</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f2f2f2;
+      text-align: center;
+      padding: 40px;
+    }
+
+    .box {
+      background: white;
+      padding: 20px;
+      width: 350px;
+      margin: auto;
+      border-radius: 10px;
+      box-shadow: 0 0 10px gray;
+    }
+
+    input {
+      width: 80%;
+      padding: 10px;
+      margin: 10px;
+      font-size: 18px;
+    }
+
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      background: blue;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: darkblue;
+    }
+
+    h2 {
+      color: green;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box">
+    <h1>Evaluate Function in JS</h1>
+
+    <!-- User enters a math expression -->
+    <input type="text" id="expression" placeholder="Enter expression like 5+5">
+
+    <br>
+
+    <button onclick="evaluateExpression()">Evaluate</button>
+
+    <h2 id="result"></h2>
+  </div>
+
+  <script>
+    // Function to evaluate the expression
+    function evaluateExpression() {
+
+      // Get value from input box
+      let exp = document.getElementById("expression").value;
+
+      // eval() evaluates the mathematical expression
+      let answer = eval(exp);
+
+      // Display result
+      document.getElementById("result").innerHTML =
+        "Result = " + answer;
+    }
+  </script>
+
+</body>
+</html>
